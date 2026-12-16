@@ -8,7 +8,7 @@ Download one with:
 ddev utility download-ddev --head
 ```
 
-or install it with [`install_ddev_head.sh`](https://raw.githubusercontent.com/ddev/ddev/main/scripts/install_ddev_head.sh). Neither needs a GitHub token.
+It needs no GitHub token.
 
 Each asset name ends with the short SHA of its commit, such as `ddev-linux-amd64-abc1234.zip`. `checksums.txt` lists the current assets and their SHA-256 sums. The release notes give the full commit SHA and the workflow run.
 
